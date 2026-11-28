@@ -1,0 +1,9 @@
+# Never ignore .kiro/ (hackathon requirement)
+node_modules/
+dist/
+coverage/
+.env*
+.vercel/
+.claude/
+.DS_Store
+.atl/
